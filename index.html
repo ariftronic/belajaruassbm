@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fafaf8" />
+    <meta
+      name="description"
+      content="Belajar untuk UAS lisan Strategi Belajar Mengajar. Baca 6 bab, latihan 18 kasus dan kuis, lalu undi satu paket untuk tiga bab pilihanmu."
+    />
+    <title>RuangSBM · Belajar UAS Lisan</title>
+    <link rel="icon" href="assets/img/logo.svg" />
+    <link rel="preload" href="assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script>
+      try {
+        if (localStorage.getItem('ruangsbm-theme') === 'dark')
+          document.documentElement.dataset.theme = 'dark';
+      } catch {}
+    </script>
+    <script defer src="assets/data.js"></script>
+    <script defer src="assets/ui.js"></script>
+    <script defer src="assets/practice.js"></script>
+    <script defer src="assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#konten">Lewati navigasi</a>
+    <header class="topbar">
+      <div class="wrap topin">
+        <a href="#beranda" class="logo" aria-label="RuangSBM beranda"
+          ><img src="assets/img/logo.svg" width="43" height="39" alt="" /><span>Ruang<b>SBM</b></span></a
+        >
+        <nav aria-label="Menu utama" id="nav"></nav>
+        <div class="tools">
+          <button class="small-btn" id="theme" aria-label="Mode gelap"></button>
+          <a
+            class="btn pdf"
+            href="assets/panduan.pdf"
+            download="Panduan-UAS-Lisan-SBM.pdf"
+            aria-label="Unduh PDF panduan UAS lisan"
+            ><span>Unduh PDF</span></a
+          >
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="konten" tabindex="-1">
+      <noscript
+        >Aktifkan JavaScript untuk belajar secara interaktif atau
+        <a href="assets/panduan.pdf">buka panduan PDF</a>.</noscript
+      >
+    </main>
+    <footer class="wrap">
+      <span>RuangSBM <span class="dot">·</span> Strategi Belajar Mengajar</span
+      ><a href="#panduan">Cara belajar <span aria-hidden="true">›</span></a>
+    </footer>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <div id="notice" role="status"></div>
+  </body>
+</html>
